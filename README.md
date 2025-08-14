@@ -22,4 +22,4 @@ A simple calculator project created in Python.
 Charan Kesubhukta | CSE Student at GIET Rajahmundry
 
 ## GitHub Profile
-https://github.com/account
+[https://github.com/CharanKesubhukta](https://github.com/CharanKesubhukta)
